@@ -54,3 +54,5 @@ That's not a flex. That's a warning.
 As prediction markets grow in both liquidity and legitimacy, they'll become increasingly attractive targets for people with early information. And each time it happens, the entire blockchain preserves a permanent audit trail. This creates an interesting dynamic: the more people abuse these systems, the more visible the crime becomes, and the harder it becomes for regulators to claim they didn't see it coming.
 
 What happens when the technology to detect financial crime becomes cheaper than the technology to commit it?
+
+Source: https://deucalionn.vercel.app/polymarket-delit-initie-jensen-huang-nvidia/
